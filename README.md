@@ -1,2 +1,36 @@
-# RandomQuotegenerator
-This Random Quote Generator is a simple and interactive web application built using HTML, CSS, and JavaScript. The project generates and displays random inspirational, motivational, or thought-provoking quotes with the click of a button. It provides users with a fresh quote each time, creating an engaging and dynamic experience. 
+# ✨ Random Quote Generator
+
+A beautiful and responsive Random Quote Generator built using HTML, CSS, and JavaScript.
+
+## 🚀 Features
+
+- Generate Random Quotes
+- New Quote Button
+- Clean UI Design
+- Responsive Layout
+- Author Name Display
+
+## 🛠 Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 📂 Project Structure
+
+CodeAlpha_RandomQuoteGenerator/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+
+## ▶ How to Run
+
+1. Download the project
+2. Open `index.html`
+3. Click "New Quote"
+
+## 👨‍💻 Developed For
+
+CodeAlpha App Development Internship
